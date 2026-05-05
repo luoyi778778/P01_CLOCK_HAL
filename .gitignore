@@ -1,0 +1,12 @@
+# Keil MDK-ARM build outputs
+MDK-ARM/P01_CLOCK_HAL/
+MDK-ARM/Objects/
+MDK-ARM/Listings/
+MDK-ARM/startup_stm32f103xb.lst
+MDK-ARM/*.uvguix.*
+
+# IDE
+.vscode/
+
+# CubeMX
+.mxproject
